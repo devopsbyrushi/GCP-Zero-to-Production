@@ -62,32 +62,6 @@ In an enterprise account, select the authorized organization and folder instead.
 
 Click **Create**. Select the new project using the project selector.
 
-### Step 4: Verify the project details
-
-IAM & Admin → Settings (or Manage Resources). Record the project name, ID and number. Check the selected project before creating resources.
-
-## 4. Essential checks after creating a project
-
-| Check | Console navigation | What to verify |
-| --- | --- | --- |
-| Billing | Billing | Correct active billing account; link it if needed |
-| Budget | Billing → Budgets & alerts | Existing account-wide budget covers this project, or create a project-specific alert |
-| IAM | IAM & Admin → IAM | Only authorized users have access; grant minimum required permissions |
-| APIs | APIs & Services → Enabled APIs & services | Enable only APIs needed for the lab |
-| Quotas | IAM & Admin → Quotas & System Limits | Check service limits before deployment |
-| Networking | VPC network → VPC networks / Firewall | Inspect existing networks and rules; restrict administrative access |
-| Labels | IAM & Admin → Settings / Labels, or Manage Resources | Add environment and application labels where supported |
-
-Menu labels can differ by account permissions and console updates. Search for the relevant page if needed.
-
-### Budget and security
-
-- Suggested monthly project alerts-only budget: ₹500, with actual-cost alerts at 50%, 90% and 100%.
-- Select this project and all services for a project-specific budget; verify recipients and credit treatment (exclude promotional credits if you want to track costs before those credits).
-- Alerts can be delayed and do not stop resource usage or cap spending.
-- A new project does not receive a separate Free Trial credit allowance. Projects linked to the same billing account share its applicable credits.
-- Do not create service account keys unless necessary. Never publish credentials, billing details or payment information in GitHub.
-- Avoid public SSH/RDP, unrestricted administrative ports and unnecessary external IPs.
 
 ### Enable Compute Engine API (for the VM lab only)
 
@@ -118,25 +92,12 @@ flowchart LR
 
 Only create the development project for this lecture. Separate projects support access and cost isolation when configured correctly; shared billing is possible.
 
-## 6. Optional: Verify using Cloud Shell
-
-Replace the example ID with your actual project ID.
-
-```bash
-gcloud projects list
-gcloud config set project flipkart-dev-2026
-gcloud config get-value project
-gcloud projects describe flipkart-dev-2026
-```
 
 ## 7. Student checklist
 
 - [ ] Project created with an appropriate name and unique ID.
 - [ ] Correct project selected in Console.
 - [ ] Billing account verified.
-- [ ] Budget alerts configured or coverage verified.
-- [ ] IAM permissions and networking reviewed.
-- [ ] Required API enabled before the next lab.
 
 ## 8. Quick quiz
 
@@ -144,9 +105,9 @@ gcloud projects describe flipkart-dev-2026
 2. Can a project ID be changed after creation?
 3. Who generates the project number?
 4. Does an alerts-only budget stop resources automatically?
-5. Is the project parent location the same as a VM region?
 
-**Answers:** 1. Yes. 2. No. 3. Google. 4. No. 5. No.
+
+**Answers:** 1. Yes. 2. No. 3. Google. 4. No. 
 
 ## 9. Cleanup
 
