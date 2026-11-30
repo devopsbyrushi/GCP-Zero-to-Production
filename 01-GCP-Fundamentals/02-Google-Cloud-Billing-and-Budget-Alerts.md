@@ -19,6 +19,8 @@ A budget alert sends an email when actual or estimated costs cross a configured 
 
 
 <img width="1448" height="1086" alt="google-cloud-billing-alerts" src="https://github.com/user-attachments/assets/dcafb17e-1350-4800-a431-d96605ca89b8" />
+<img width="1485" height="742" alt="image" src="https://github.com/user-attachments/assets/e9769c20-57ea-4130-a90e-c52700a4ee2b" />
+
 
 
 > Budget alerts notify you about costs; they do not automatically stop resources or charges.
