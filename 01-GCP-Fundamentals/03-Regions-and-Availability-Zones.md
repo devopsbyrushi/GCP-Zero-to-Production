@@ -1,4 +1,4 @@
-# Lecture 03 – Regions and Availability Zones
+# Lecture 04 – Regions and Availability Zones
 
 **Course:** GCP Zero to Production  
 **Instructor:** Rushi – Lead DevOps & Cloud  
