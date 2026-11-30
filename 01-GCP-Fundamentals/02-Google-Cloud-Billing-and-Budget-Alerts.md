@@ -17,7 +17,9 @@ A budget alert sends an email when actual or estimated costs cross a configured 
 
 ## 2. How do Billing Alerts Work?
 
-![Google Cloud billing budget of ₹500 with 50%, 90% and 100% email alert thresholds](images/google-cloud-billing-alerts.png)
+
+<img width="1448" height="1086" alt="google-cloud-billing-alerts" src="https://github.com/user-attachments/assets/dcafb17e-1350-4800-a431-d96605ca89b8" />
+
 
 > Budget alerts notify you about costs; they do not automatically stop resources or charges.
 
