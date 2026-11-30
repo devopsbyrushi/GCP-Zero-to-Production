@@ -1,4 +1,4 @@
-# Lecture 05 – Creating and Managing a Google Cloud Project
+# Lecture 03 – Creating and Managing a Google Cloud Project
 
 **Course:** GCP Zero to Production  
 **Section:** 01 – GCP Fundamentals  
