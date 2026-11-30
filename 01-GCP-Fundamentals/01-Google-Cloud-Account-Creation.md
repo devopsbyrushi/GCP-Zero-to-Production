@@ -14,7 +14,7 @@
 - Mobile number and identity verification details, if required.
 - A web browser and internet connection.
 
-> **Note:** The instructor uses `rushiinfotechlabs@gmail.com` for this demonstration. Students must use their own Google account and payment details. Never share passwords, OTPs, card details or identity documents in GitHub or recorded videos.
+> **Note:** Im using `rushiinfotechlabs@gmail.com` for this demonstration. Students must use their own Google account and payment details. Never share passwords, OTPs, card details or identity documents in GitHub or recorded videos.
 
 ## 2. Create a Google Cloud Account
 
@@ -53,29 +53,17 @@ A temporary bank authorization may appear during payment verification. Check whe
 
 | Payment method | Approximate initial amount |
 | --- | --- |
-| Credit Card | ₹0–₹93 (temporary hold) |
-| Debit Card | ₹0–₹93 (temporary hold, if supported) |
-| PhonePe / Google Pay (UPI) | ₹500–₹1,000 (prepayment, if eligible) |
+| Credit Card | ₹2rs (temporary hold) |
+| Debit Card | ₹2rs (temporary hold, if supported) |
+| PhonePe / Google Pay (UPI) | ₹500–₹2,000 (prepayment, if eligible) |
 
 > **Note:** Card holds are temporary; UPI prepayments apply to eligible accounts and may not be available for individual Free Trial signup. Amounts are indicative; check the payment screen before approving.
 
 > [!WARNING]
 > The Free Trial does not automatically convert to a paid account. Do not manually upgrade just to complete this lecture. After upgrading, charges can accrue for usage outside applicable credits and free limits. A budget alert or an AutoPay limit does not cap total cloud usage charges.
 
-## 3. Explore the Google Cloud Console
 
-Google Cloud Console → Navigation menu (☰)
-
-| Service | Purpose |
-| --- | --- |
-| IAM & Admin | Manage identity, permissions and projects |
-| Billing | Track usage costs, credits and budgets |
-| Compute Engine | Manage virtual machines |
-| VPC network | Manage cloud networking |
-| Cloud Storage | Store objects and files |
-| Cloud Shell | Run Google Cloud CLI commands |
-
-## 4. Verify the Billing Account
+## 3. Verify the Billing Account
 
 Google Cloud Console → Billing → Manage billing accounts → Select your billing account
 
@@ -84,7 +72,7 @@ Google Cloud Console → Billing → Manage billing accounts → Select your bil
 - Complete any outstanding verification prompts.
 - Do not create another billing account if an appropriate one already exists.
 
-## 5. Create Your First Google Cloud Project
+## 4. Create Your First Google Cloud Project
 
 Google Cloud Console → Project selector (top bar) → New Project
 
@@ -107,7 +95,7 @@ Google Cloud Console → Billing → Select the new project → Verify linked bi
 
 If billing is not linked, use the available **Link a billing account** or **Enable billing** action and choose the intended existing billing account. Verify that it is the correct trial or authorized paid account before continuing.
 
-## 6. Configure a Billing Budget and Alerts
+## 5. Configure a Billing Budget and Alerts
 
 Google Cloud Console → Billing → Select billing account → Budgets & alerts → Create budget
 
@@ -130,7 +118,7 @@ Use the following example for a low-cost training environment:
 > [!WARNING]
 > An alerts-only budget does **not** stop services or guarantee a spending limit. Cost reporting and alerts can be delayed. Monitor billing regularly and delete unused resources. Some services support separate spend-cap budgets, but these are not universal or instantaneous.
 
-## 7. Secure Your Google Account
+## 6. Secure Your Google Account
 
 Google Account → Security → 2-Step Verification
 
@@ -139,39 +127,8 @@ Google Account → Security → 2-Step Verification
 - Do not expose SSH, RDP, Jenkins or Docker management ports to the public internet.
 - Use restricted access and minimum permissions when creating resources in later lectures.
 
-## 8. Activate Cloud Shell
 
-Google Cloud Console → Select your training project → Activate Cloud Shell (top-right terminal icon)
-
-Authorize Cloud Shell when prompted. Run the following read-only commands:
-
-```bash
-gcloud auth list
-```
-
-```bash
-gcloud projects list
-```
-
-```bash
-gcloud config list
-```
-
-If necessary, set the active project using your actual project ID:
-
-```bash
-gcloud config set project YOUR_PROJECT_ID
-```
-
-Verify the selected project:
-
-```bash
-gcloud config get-value project
-```
-
-Expected result: your own training project ID. These commands do not deploy virtual machines, disks or databases into your project.
-
-## 9. Verify Your Environment
+## . Verify Your Environment
 
 - [ ] Google Cloud signup completed.
 - [ ] Billing account type and status verified.
@@ -180,11 +137,10 @@ Expected result: your own training project ID. These commands do not deploy virt
 - [ ] Correct billing account linked, if needed.
 - [ ] Monthly budget and email alerts configured.
 - [ ] Google account secured with 2-Step Verification.
-- [ ] Cloud Shell opened and active project verified.
 
 **End of lab:** Keep the empty training project for subsequent lectures. Check Billing → Reports for unexpected usage. No VM, disk, static IP, database or other billable workload needs to be created in this lecture.
 
-## 10. Student Assignment
+## Task 1. Student Assignment
 
 Create your own Google Cloud training project, verify billing, configure a budget and run the Cloud Shell verification commands. Keep a screenshot of the project dashboard with sensitive information hidden. Do not share payment information, identity documents or credentials.
 
