@@ -1,4 +1,4 @@
-# Lecture 03 – Google Cloud Billing and Budget Alerts
+# Lecture 02 – Google Cloud Billing and Budget Alerts
 
 **Course:** GCP Zero to Production  
 **Section:** 01 – GCP Fundamentals  
