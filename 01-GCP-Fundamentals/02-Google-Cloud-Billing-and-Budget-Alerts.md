@@ -53,20 +53,14 @@ A budget alert sends an email when actual or estimated costs cross a configured 
 2. Enter the name `rushiinfotech-monthly-budget`.
 3. Click **Next**.
 
-### Step 3: Configure the Scope
 
-1. Set the time range to **Monthly**.
-2. Select all projects and services (requires appropriate billing account permissions).
-3. Under **Savings**, clear the **Promotions** checkbox if you want to track costs before Free Trial promotional credits are applied. Keep other savings settings as required.
-4. Click **Next**.
-
-### Step 4: Set the Budget Amount
+### Step 3: Set the Budget Amount
 
 1. Select **Specified amount**.
 2. Enter **500** if the billing currency is INR.
 3. Click **Next**.
 
-### Step 5: Configure Alert Thresholds
+### Step 4: Configure Alert Thresholds
 
 | Threshold | Amount | Trigger on |
 | --- | ---: | --- |
@@ -78,13 +72,13 @@ A budget alert sends an email when actual or estimated costs cross a configured 
 - **Actual spend:** Costs already recorded during the budget period.
 - **Forecasted spend:** Estimated costs by the end of the budget period.
 
-### Step 6: Configure Email Notifications
+### Step 5: Configure Email Notifications
 
 1. Enable **Email alerts to billing admins and users**.
 2. Confirm your lab account has an eligible billing role. For a different email recipient, link a Cloud Monitoring email notification channel.
 3. Click **Finish**.
 
-### Step 7: Verify the Budget
+### Step 6: Verify the Budget
 
 Go to **Billing → Budgets & alerts** and verify the budget name, amount, scope and thresholds. Open **Billing → Reports** to review costs by project or service.
 
@@ -105,10 +99,7 @@ Create a monthly budget of ₹500 (or a suitable amount in your billing currency
 ## 7. Quiz
 
 1. Does an alerts-only budget automatically stop resources? **No.**
-2. What is the 50% alert amount for a ₹500 budget? **₹250.**
-3. Can a budget monitor multiple projects? **Yes, with suitable billing permissions.**
-4. What does forecasted spend mean? **Estimated cost by the end of the budget period.**
-5. Are billing alerts guaranteed to arrive immediately? **No.**
+
 
 ## 8. Official Reference
 
