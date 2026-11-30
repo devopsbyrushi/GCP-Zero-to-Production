@@ -1,4 +1,4 @@
-# Lecture 04 – Create a Virtual Machine and Connect Using SSH
+# Lecture 05 – Create a Virtual Machine and Connect Using SSH
 
 **Course:** GCP Zero to Production  
 **Section:** 01 – GCP Fundamentals  
@@ -48,38 +48,13 @@ flowchart LR
 | Operating system | Ubuntu |
 | Version | Ubuntu 24.04 LTS (x86/64) |
 | Boot disk | 10 GB standard persistent disk, or the minimum offered for the image |
-| Network | `default` (if available) |
-| Network tag | `lecture04-ssh` |
-| External IPv4 address | None |
-| Service account | No service account (not needed for this lab) |
-| Allow HTTP / HTTPS traffic | Unchecked |
 
-In the Networking section, set the network tag and edit the network interface to remove the external IPv4 address. Keep boot disk auto-delete enabled for this disposable lab.
 
 Click **Create** and wait until the instance is running.
 
 > These are suggested lab settings. Mumbai VMs may incur charges; check the estimated cost shown before creating the VM. If the default VPC is unavailable, use an authorized VPC with a subnet in Mumbai.
 
-## 6. Enable secure SSH access (one-time setup)
 
-We will use Identity-Aware Proxy (IAP) so that our VM does not need a public IP address.
-
-Open **VPC network → Firewall → Create firewall rule** (or search for Firewall in the console).
-
-| Parameter | Value |
-|---|---|
-| Name | `lecture04-allow-iap-ssh` |
-| Network | Same VPC as the VM |
-| Direction | Ingress |
-| Action | Allow |
-| Targets | Specified target tags |
-| Target tag | `lecture04-ssh` |
-| Source IPv4 ranges | `35.235.240.0/20` |
-| Protocols and ports | TCP: `22` |
-
-Click **Create**. Enable the Identity-Aware Proxy API if required. If your account lacks access, ask the project administrator for the IAP-secured Tunnel User role and applicable Compute Engine SSH permissions (OS Login permissions if enabled).
-
-> Do not create a public SSH rule with source `0.0.0.0/0` for this lab.
 
 ## 7. Connect to the VM using SSH
 
@@ -92,16 +67,10 @@ Click **Create**. Enable the Identity-Aware Proxy API if required. If your accou
 Run the following commands inside the VM:
 
 ```bash
-hostname
-whoami
-pwd
+date
+cal
 ```
 
-| Command | Purpose |
-|---|---|
-| `hostname` | Display the server name |
-| `whoami` | Display the logged-in user |
-| `pwd` | Display the current directory |
 
 ## 8. Create a simple file named flipkart
 
@@ -117,64 +86,31 @@ touch flipkart
 ls -l flipkart
 ```
 
-### Step 3: Add content to the file
 
-```bash
-echo "Welcome to Flipkart" > flipkart
-```
 
-### Step 4: Display the file content
 
-```bash
-cat flipkart
-```
+## 9. Student assignment
 
-**Expected output:**
+Create a file called `amazon`, and display the file 
 
-```text
-Welcome to Flipkart
-```
-
-> `touch` creates an empty file if it does not exist. `>` replaces the file's existing contents. `cat` displays its contents.
-
-## 9. Disconnect and reconnect
-
-```bash
-exit
-```
-
-Click **SSH** again on the same VM and run:
-
-```bash
-cat ~/flipkart
-```
-
-The file remains available after disconnecting because it is stored on the VM's boot disk.
-
-## 10. Student assignment
-
-Create a file called `amazon`, add the text `Welcome to Amazon`, and display the file content.
-
-## 11. Resource cleanup
+## 10. Resource cleanup
 
 - Copy any files you want to keep before deleting the VM.
 - Go to **Compute Engine → VM instances**, select `flipkart-vm` and delete it when the lab is finished.
 - Verify the boot disk was deleted; remove any unused lab disks or reserved IP addresses if created.
-- Delete the firewall rule `lecture04-allow-iap-ssh` if no longer needed.
 
 Stopping a VM does not necessarily stop all charges. Budget alerts do not automatically limit spending.
 
-## 12. Quick quiz
+## 11. Quick quiz
 
 1. Which GCP service creates virtual machines?
 2. What is the default SSH port?
 3. Which Linux command creates an empty file?
-4. Which command displays file contents?
-5. Does closing SSH stop the VM?
+4. Does closing SSH stop the VM?
 
-**Answers:** 1. Compute Engine; 2. TCP 22; 3. `touch`; 4. `cat`; 5. No.
+**Answers:** 1. Compute Engine; 2. TCP 22; 3. `touch`;  4. No.
 
-## 13. Official references
+## 12. Official references
 
 - [Create a Linux VM](https://docs.cloud.google.com/compute/docs/create-linux-vm-instance)
 - [SSH-in-browser](https://docs.cloud.google.com/compute/docs/connect/ssh-in-browser)
