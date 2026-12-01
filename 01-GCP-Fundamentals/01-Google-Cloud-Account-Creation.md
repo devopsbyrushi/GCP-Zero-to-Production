@@ -55,7 +55,7 @@ A temporary bank authorization may appear during payment verification. Check whe
 | --- | --- |
 | Credit Card | ₹2rs (temporary hold) |
 | Debit Card | ₹2rs (temporary hold, if supported) |
-| PhonePe / Google Pay (UPI) | ₹500–₹2,000 (prepayment, if eligible) |
+| PhonePe / Google Pay (UPI) | ₹500–₹15,000 (prepayment, if eligible) |
 
 > **Note:** Card holds are temporary; UPI prepayments apply to eligible accounts and may not be available for individual Free Trial signup. Amounts are indicative; check the payment screen before approving.
 
