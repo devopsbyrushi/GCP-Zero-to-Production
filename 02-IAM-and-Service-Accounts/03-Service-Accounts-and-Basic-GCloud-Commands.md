@@ -208,8 +208,7 @@ For today's practical, let's use **Google Cloud Shell** with our signed-in Googl
 | `gcloud projects list` | List accessible projects. |
 | `gcloud projects create PROJECT_ID` | Create a new project using a globally unique ID. |
 | `gcloud config set project PROJECT_ID` | Select a project. |
-| `gcloud config get-value project` | Check the selected project. |
-| `gcloud projects describe PROJECT_ID` | View project information. |
+
 
 **Generic command:** `gcloud config set project PROJECT_ID`
 
@@ -226,11 +225,6 @@ Set the default zone once, so we don't need to repeat it in every command.
 
 **Generic command:** `gcloud config set compute/zone ZONE`
 
-**Example used in our lecture:**
-
-```bash
-gcloud config set compute/zone us-central1-a
-```
 
 ## 10. Basic VM management commands
 
@@ -284,23 +278,6 @@ gcloud compute instances stop flipkart-vm
 gcloud compute instances delete flipkart-vm
 ```
 
-Confirm deletion only for our practice VM. List the VMs again to verify cleanup.
-
-## 11. Quick revision
-
-| Keyword | Meaning |
-| --- | --- |
-| `create` | Create a resource |
-| `list` | List resources |
-| `describe` | Display resource details |
-| `stop` | Stop a VM |
-| `delete` | Delete a resource |
-
-- A service account is a machine identity; gcloud is a command-line tool.
-- Both human and service accounts need appropriate IAM permissions.
-- Always verify the project before running commands.
-- Stopping a VM may leave disk charges. Delete our practice VM and verify that unused disks are removed.
-- Remove the newly created service account if it was only for practice and is no longer in use.
 
 ## References
 
