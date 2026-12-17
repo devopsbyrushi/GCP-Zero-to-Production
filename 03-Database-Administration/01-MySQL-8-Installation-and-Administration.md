@@ -1,4 +1,4 @@
-# Lecture 05 – MySQL 8.0 Installation and Database Administration
+# MySQL 8.0 Installation and Database Administration
 
 **Course:** GCP Zero to Production  
 **Trainer:** Rushi – Lead DevOps & Cloud  
