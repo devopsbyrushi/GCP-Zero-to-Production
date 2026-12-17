@@ -83,22 +83,6 @@ CREATE DATABASE DATABASE_NAME;
 USE DATABASE_NAME;
 ```
 
-**Example used in our lecture:**
-
-```sql
-CREATE DATABASE flipkart;
-USE flipkart;
-
-CREATE TABLE products (
-    id INT PRIMARY KEY,
-    name VARCHAR(100),
-    price DECIMAL(10,2)
-);
-
-INSERT INTO products VALUES
-(1, 'Laptop', 45000.00),
-(2, 'Mobile', 20000.00),
-(3, 'Headphones', 1500.00);
 
 SHOW TABLES;
 SELECT * FROM products;
