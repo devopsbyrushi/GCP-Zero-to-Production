@@ -17,7 +17,6 @@ MySQL is a relational database management system used to store and retrieve data
 
 | Parameter | Value used in our lecture |
 |---|---|
-| Project | `interns-project-cicd` |
 | VM | `mysql` |
 | Zone | `us-central1-f` |
 | Machine type | `e2-medium` |
