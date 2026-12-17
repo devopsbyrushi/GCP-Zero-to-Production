@@ -176,15 +176,7 @@ Run these inside MySQL as root (`sudo mysql` from the Ubuntu terminal).
 | `REVOKE DELETE ON DATABASE_NAME.* FROM 'USERNAME'@'localhost';` | Remove DELETE permission. |
 | `DROP USER 'USERNAME'@'localhost';` | Remove an account when no longer needed. |
 
-**Example used in our lecture – revoke DELETE:**
 
-```sql
-REVOKE DELETE ON flipkart.* FROM 'flipkartuser'@'localhost';
-SHOW GRANTS FOR 'flipkartuser'@'localhost';
-exit;
-```
-
-We don't need to run FLUSH PRIVILEGES after CREATE USER, GRANT or REVOKE.
 
 ## 7. Take a MySQL database backup
 
