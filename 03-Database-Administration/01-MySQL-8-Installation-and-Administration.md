@@ -69,6 +69,7 @@ CREATE DATABASE Fundstranser;
 CREATE DATABASE creditcard;
 SHOW DATABASES;
 USE creditcard;
+show tables;
 ```
 
 ## 7. Create a read-only user
