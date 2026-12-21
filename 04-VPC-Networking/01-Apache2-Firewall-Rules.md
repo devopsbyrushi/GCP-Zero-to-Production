@@ -1,4 +1,4 @@
-# Lecture 01 – Apache2, Firewall Rules and Introduction to VPC
+# Lecture 01 – Apache2, Firewall Rules
 
 **Course:** GCP Zero to Production  
 **Section 04:** VPC Networking  
